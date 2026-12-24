@@ -13,7 +13,8 @@ You can also find all posts in order, from latest to earliest, [on this page](/p
 
 #### General Robotics
 
-Robots are complex systems that require a breadth of technical domains. Sometimes it's worth not digging too deep into any one technical topic, but rather discussing robots at the system level.
+Robots are complex systems that require a breadth of technical domains.
+Sometimes it's worth not digging too deep into any one technical topic, but rather discussing robots at the system level.
 
 - [Anatomy of a Robotic System](/2020/06/06/anatomy-of-a-robotic-system/)
 - [2020 in Review: Home Service Robotics at MIT CSAIL](/2020/12/30/2020-review-service-robotics-mit-csail/)
@@ -23,7 +24,8 @@ Robots are complex systems that require a breadth of technical domains. Sometime
 
 #### Task and Motion Planning
 
-My personal favorite aspect of robotics engineering. How do you go from a high-level task specification to something modular, robust, and executable?
+My personal favorite aspect of robotics engineering.
+How do you go from a high-level task specification to something modular, robust, and executable?
 
 - [Introduction to Behavior Trees](/2021/05/08/introduction-to-behavior-trees/)
 - [2020 in Review: Home Service Robotics at MIT CSAIL](/2020/12/30/2020-review-service-robotics-mit-csail/)
@@ -36,7 +38,9 @@ My personal favorite aspect of robotics engineering. How do you go from a high-l
 
 #### Motion Planning and Navigation
 
-Humans and animals can unconsciously control the low-level motion of their bodies once they're old enough to learn basic motor skills. Robots... not so much. How does a high-level behavior then get resolved to a motion plan or trajectory for its actuators?
+Humans and animals can unconsciously control the low-level motion of their bodies once they're old enough to learn basic motor skills.
+Robots... not so much.
+How does a high-level behavior then get resolved to a motion plan or trajectory for its actuators?
 
 - [How do Robot Manipulators Move?](/2024/06/30/how-do-robot-manipulators-move/)
 
@@ -44,7 +48,8 @@ Humans and animals can unconsciously control the low-level motion of their bodie
 
 #### Computer Vision
 
-Vision sensors, such as cameras and lidar, contain rich information about the environment. How can a robot extract this information to help it accomplish tasks?
+Vision sensors, such as cameras and lidar, contain rich information about the environment.
+How can a robot extract this information to help it accomplish tasks?
 
 - [Object Detection and Instance Segmentation with Detectron2](/2020/11/22/object-detection-and-instance-segmentation-with-detectron2/)
 
@@ -83,7 +88,8 @@ Best practices and resources for programming and software development, with an o
 
 #### Career / Personal
 
-Occasionally it's nice to take a break from deeply technical topics and talk about more personal topics. Think of this as the "other" category of the blog.
+Occasionally it's nice to take a break from deeply technical topics and talk about more personal topics.
+Think of this as the "other" category of the blog.
 
 - [Advice to Young Engineers](/2024/07/28/advice-to-young-engineers/)
 - [2021 in Review, Part 2: A Career Stretch](/2022/01/08/2021-in-review-part-2-a-career-stretch/)
