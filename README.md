@@ -9,8 +9,8 @@ This is the source code for my personal website, built with [Hugo](https://gohug
 2. Clone the repository with its theme submodule:
 
    ```bash
-   git clone --recursive https://github.com/sea-bass/roboticseabass.github.io.git
-   cd roboticseabass.github.io
+   git clone --recursive https://github.com/sea-bass/roboticseabass.com.git
+   cd roboticseabass.com
    ```
 
    If you already cloned without `--recursive`, fetch the theme with:
