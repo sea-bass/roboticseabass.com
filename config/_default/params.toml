@@ -1,2 +1,19 @@
 logo = "logos/rsblogo.png"
 footerLogo = "logos/rsblogo.png"
+
+description = "Learn assorted topics in robotics, AI, programming, and more."
+
+# Posts are page bundles: content/posts/<date>-<slug>/index.md with media alongside.
+usePageBundles = true
+mainSections = ["posts"]
+blogDir = "posts"
+
+# Number of code lines shown before a block is collapsed (it can still be expanded).
+codeMaxLines = 30
+codeLineNumbers = false
+
+# Render LaTeX with KaTeX: \( ... \) inline, $$ ... $$ for display equations.
+enableMathNotation = true
+
+[author]
+name = "Sebastian Castro"

@@ -1,0 +1,14 @@
+{{- /*
+  Video file from the page bundle, with an optional Markdown caption as inner content.
+  Usage: {{< localvideo src="clip.mp4" >}}Caption{{< /localvideo >}}
+*/ -}}
+{{- $src := .Get "src" -}}
+{{- $url := $src -}}
+{{- with .Page.Resources.GetMatch $src }}{{ $url = .RelPermalink }}{{ else }}{{ warnf "localvideo shortcode: %q not found in %s" $src $.Page.File.Path }}{{ end -}}
+{{- $caption := trim .Inner " \n" -}}
+<figure class="post_image post_video">
+  <video controls preload="metadata" src="{{ $url }}"></video>
+  {{- with $caption }}
+  <figcaption>{{ . | $.Page.RenderString }}</figcaption>
+  {{- end }}
+</figure>

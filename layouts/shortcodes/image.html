@@ -1,0 +1,19 @@
+{{- /*
+  Image from the page bundle, with an optional Markdown caption as inner content.
+  Usage:
+    {{< image src="foo.png" alt="Alt text" width="400" >}}
+    Caption with *Markdown*.
+    {{< /image >}}
+  or, without a caption: {{< image src="foo.png" />}}
+*/ -}}
+{{- $src := .Get "src" -}}
+{{- $url := $src -}}
+{{- $res := .Page.Resources.GetMatch $src -}}
+{{- with $res }}{{ $url = .RelPermalink }}{{ else }}{{ if not (hasPrefix $src "http") }}{{ warnf "image shortcode: %q not found in %s" $src $.Page.File.Path }}{{ end }}{{ end -}}
+{{- $caption := trim .Inner " \n" -}}
+<figure class="post_image{{ with .Get "class" }} {{ . }}{{ end }}">
+  <a href="{{ $url }}"><img loading="lazy" decoding="async" src="{{ $url }}" alt="{{ .Get "alt" }}"{{ with .Get "width" }} style="width: {{ . }}px"{{ end }}></a>
+  {{- with $caption }}
+  <figcaption>{{ . | $.Page.RenderString }}</figcaption>
+  {{- end }}
+</figure>

@@ -1,0 +1,16 @@
+[goldmark]
+  [goldmark.renderer]
+    unsafe = true # a few posts use inline HTML (<u>, <sup>, <br>)
+  [goldmark.extensions.passthrough]
+    enable = true # keep LaTeX intact for KaTeX
+    [goldmark.extensions.passthrough.delimiters]
+      block = [['$$', '$$']]
+      inline = [['\(', '\)']]
+
+[highlight]
+  codeFences = true
+  guessSyntax = false # unlabelled code blocks stay plain instead of being mis-detected
+  lineNos = true # required by the Clarity code block controls
+  lineNumbersInTable = false
+  noClasses = false
+  tabWidth = 2

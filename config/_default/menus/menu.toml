@@ -4,6 +4,11 @@
   weight = -110
 
 [[main]]
+  name = "Blog"
+  url = "blog/"
+  weight = -108
+
+[[main]]
   name = "About"
   url = "about/"
   weight = -107
@@ -20,6 +25,10 @@
   weight = 2
   url = "https://twitter.com/roboticseabass"
 [[social]]
-  name = "linkedin"
+  name = "bluesky"
   weight = 3
+  url = "https://bsky.app/profile/roboticseabass.com"
+[[social]]
+  name = "linkedin"
+  weight = 4
   url = "https://www.linkedin.com/in/sebastian-a-castro"

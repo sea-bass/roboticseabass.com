@@ -1,7 +1,0 @@
-baseURL = 'https://example.org/'
-languageCode = 'en-us'
-title = 'Robotic Sea Bass'
-
-theme = 'clarity'
-introDescription = "Learn about Robotics, Software, and AI."
-copyright = "Sebastian Castro"
