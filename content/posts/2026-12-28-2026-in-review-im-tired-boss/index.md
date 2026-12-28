@@ -80,7 +80,7 @@ We've been building on the existing open-source core of the [Integrated Mobile E
 Getting to contribute to open source as part of your job is always nice.
 
 Moreover, the simulation side uses [`mujoco_ros2_control`](https://github.com/ros-controls/mujoco_ros2_control), which was originally developed at NASA and was later officially transferred to the `ros2_control` organization, thanks to the support of Sai Kishor at [PAL Robotics](https://pal-robotics.com/).
-PAL has been using this MuJoCo-ROS interface for deploying locomotion policies with reinforcement learning to their [Kangaroo robot](https://youtu.be/OTRHLt30RiA?si=8PBM16SQAZZ5HLmg).
+PAL has been using this MuJoCo-ROS interface for deploying locomotion policies trained with reinforcement learning to their [Kangaroo robot](https://youtu.be/OTRHLt30RiA?si=8PBM16SQAZZ5HLmg).
 It's been a real positive that NASA is building out the library to support sensor-rich, multi-robot mobile manipulation setups while PAL is separately tackling the locomotion application.
 This keeps either side from overfitting to its own needs, thereby ensuring the tools remain applicable to a broad audience.
 In my opinion, this is a great example of a successful open-source collaboration across organizations.
@@ -203,7 +203,8 @@ You see this on both sides of the current flame war, by the way.
 For every hobbyist who vibe-coded a LeRobot script to train a pick-and-place policy at a hackathon and is now enjoying tons of likes on X with lukewarm "if you aren't training VLAs, ngmi" takes, there's a tech bro armed with tokens who heard a podcast about the latest agentic productivity grift and decided to outsource all market research, business strategy, development efforts, and general expertise to LLMs because they (factually) are good enough to get you started.
 That is to say, there are myriad paths for someone to be socially engineered into being insufferable.
 
-As a roboticist from the "classical" camp who is trying to learn and stay up to date, I find it ridiculously difficult to find substance.
+As a roboticist from the "classical" camp who is trying to learn and stay up to date, I find it ridiculously difficult to seek substance.
+Every other new paper is apparently a "paradigm shift", and there are quite a few papers out there.
 The more measured voices, who are solving problems just as meaningful (if not more so), are getting drowned out by the noise.
 I'm not saying advocating for yourself and your own work is bad, but it seems we've fallen into a local minimum where discarding humility is the best way to gain visibility, and I do not like it.
 
