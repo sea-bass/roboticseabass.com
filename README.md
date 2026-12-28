@@ -25,7 +25,8 @@ This is the source code for my personal website, built with [Hugo](https://gohug
    hugo server
    ```
 
-   Then open <http://localhost:1313/>. The site rebuilds and the browser reloads whenever a file changes. Add `--buildDrafts` to include posts marked `draft = true`.
+   Then open <http://localhost:1313/>. The site rebuilds and the browser reloads whenever a file changes.
+   Add `--buildDrafts` to include posts marked `draft = true`, and `--buildFuture` to include posts marked for publish at a future date.
 
 To produce the static site exactly as it is deployed, run `hugo --gc --minify`; the output goes to `public/`.
 
