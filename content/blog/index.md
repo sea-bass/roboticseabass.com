@@ -83,6 +83,7 @@ Best practices and resources for programming and software development, with an o
 - [An Updated Guide to Docker Compose and ROS 2](/2023/07/09/updated-guide-docker-and-ros2/)
 - [Building a Python Toolbox for Robot Behavior](/2022/06/19/building-a-python-toolbox-for-robot-behavior/)
 - [2025 in Review: Developer Experience](/2025/12/27/2025-in-review-developer-experience/)
+- [2026 in Review: I'm Tired, Boss](/2026/12/28/2026-in-review-im-tired-boss/)
 
 ---
 
@@ -100,6 +101,7 @@ Think of this as the "other" category of the blog.
 - [ROSCon 2025: Highlights from Singapore](/2025/10/31/roscon-2025-highlights-from-singapore/)
 - [2025 in Review: Developer Experience](/2025/12/27/2025-in-review-developer-experience/)
 - [Conference Season 2026: ROSCon and IROS](/2026/09/28/conference-season-2026-roscon-and-iros/)
+- [2026 in Review: I'm Tired, Boss](/2026/12/28/2026-in-review-im-tired-boss/)
 
 ---
 
